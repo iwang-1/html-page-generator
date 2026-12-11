@@ -1,5 +1,8 @@
 # html-page-generator
 
+[![CI](https://github.com/iwang-1/html-page-generator/actions/workflows/ci.yml/badge.svg)](https://github.com/iwang-1/html-page-generator/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+
 Builds HTML pages from an element class hierarchy in Java.
 
 ```bash
